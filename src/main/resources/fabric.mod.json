@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "shatter",
+  "version": "${version}",
+  "name": "SHATTER",
+  "description": "Anarchy & crystal PvP client.",
+  "authors": ["Kakaos"],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "icon": "assets/shatter/textures/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.shatter.Shatter"]
+  },
+  "mixins": ["shatter.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
